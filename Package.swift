@@ -23,7 +23,7 @@ let package = Package(
 		// Targets can depend on other targets in this package and products from dependencies.
 		.binaryTarget(
 			name: "mpg123",
-			url: "https://github.com/sbooth/mpg123-binary-xcframework/releases/download/0.3.1/mpg123.xcframework.zip",
-			checksum: "1dbc6d2981fe7f36871a6110acd161e68e587f28daf34551c3e5ec3376af8aec"),
+			url: "https://github.com/sbooth/mpg123-binary-xcframework/releases/download/0.4.0/mpg123.xcframework.zip",
+			checksum: "a16ae18cf71924b996d7132199357bf24a438377f9019bcba564472e672bd13d"),
 	]
 )
